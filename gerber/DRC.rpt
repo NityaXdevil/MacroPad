@@ -1,0 +1,420 @@
+** Drc report for macopad.kicad_pcb **
+** Created on 2026-12-24T20:27:59 **
+** Report includes: Errors, Warnings **
+
+** Found 101 DRC violations **
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 19.69 mils; actual 17.54 mils)
+    Rule: board setup constraints edge; error
+    @(5379.14 mils, 3701.02 mils): Arc of D24 on Edge.Cuts
+    @(5420.24 mils, 3703.42 mils): Track [/5V] on F.Cu, length 17.04 mils
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 19.69 mils; actual 17.54 mils)
+    Rule: board setup constraints edge; error
+    @(5379.14 mils, 3701.02 mils): Arc of D24 on Edge.Cuts
+    @(5420.24 mils, 3689.85 mils): Track [/5V] on F.Cu, length 13.58 mils
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 19.69 mils; actual 18.96 mils)
+    Rule: board setup constraints edge; error
+    @(5379.14 mils, 3701.02 mils): Arc of D24 on Edge.Cuts
+    @(5420.00 mils, 3689.44 mils): Track [/5V] on F.Cu, length 0.48 mils
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 19.69 mils; actual 18.85 mils)
+    Rule: board setup constraints edge; error
+    @(5379.14 mils, 3701.02 mils): Arc of D24 on Edge.Cuts
+    @(5420.00 mils, 3640.00 mils): Track [/5V] on F.Cu, length 49.44 mils
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 19.69 mils; actual 12.42 mils)
+    Rule: board setup constraints edge; error
+    @(5406.02 mils, 3772.57 mils): Arc of D24 on Edge.Cuts
+    @(5434.57 mils, 3774.53 mils): Pad 4 [unconnected-(D24-DOUT-Pad4)] of D24 on F.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 19.69 mils; actual 9.71 mils)
+    Rule: board setup constraints edge; error
+    @(5379.14 mils, 3701.02 mils): Arc of D24 on Edge.Cuts
+    @(5434.57 mils, 3715.47 mils): Pad 3 [/5V] of D24 on F.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 19.69 mils; actual 9.71 mils)
+    Rule: board setup constraints edge; error
+    @(5275.43 mils, 3701.02 mils): Arc of D24 on Edge.Cuts
+    @(5220.00 mils, 3715.47 mils): Pad 2 [Net-(D23-DOUT)] of D24 on F.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 19.69 mils; actual 9.71 mils)
+    Rule: board setup constraints edge; error
+    @(5275.43 mils, 3788.98 mils): Arc of D24 on Edge.Cuts
+    @(5220.00 mils, 3774.53 mils): Pad 1 [GND] of D24 on F.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 19.69 mils; actual 13.78 mils)
+    Rule: board setup constraints edge; error
+    @(7060.47 mils, 2795.35 mils): Segment of D18 on Edge.Cuts
+    @(7030.94 mils, 2755.00 mils): Pad 1 [GND] of D18 on F.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 19.69 mils; actual 13.78 mils)
+    Rule: board setup constraints edge; error
+    @(7060.47 mils, 2795.35 mils): Segment of D18 on Edge.Cuts
+    @(7090.00 mils, 2755.00 mils): Pad 2 [Net-(D17-DOUT)] of D18 on F.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 19.69 mils; actual 13.78 mils)
+    Rule: board setup constraints edge; error
+    @(7060.47 mils, 2929.21 mils): Segment of D18 on Edge.Cuts
+    @(7090.00 mils, 2969.57 mils): Pad 3 [/5V] of D18 on F.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 19.69 mils; actual 13.78 mils)
+    Rule: board setup constraints edge; error
+    @(7060.47 mils, 2929.21 mils): Segment of D18 on Edge.Cuts
+    @(7030.94 mils, 2969.57 mils): Pad 4 [Net-(D18-DOUT)] of D18 on F.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 19.69 mils; actual 13.78 mils)
+    Rule: board setup constraints edge; error
+    @(4825.00 mils, 2934.65 mils): Segment of D9 on Edge.Cuts
+    @(4854.53 mils, 2975.00 mils): Pad 1 [GND] of D9 on F.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 19.69 mils; actual 13.78 mils)
+    Rule: board setup constraints edge; error
+    @(4825.00 mils, 2934.65 mils): Segment of D9 on Edge.Cuts
+    @(4795.47 mils, 2975.00 mils): Pad 2 [/RGB_DIN] of D9 on F.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 19.69 mils; actual 12.42 mils)
+    Rule: board setup constraints edge; error
+    @(4797.43 mils, 2788.98 mils): Arc of D9 on Edge.Cuts
+    @(4795.47 mils, 2760.43 mils): Pad 3 [/5V] of D9 on F.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 19.69 mils; actual 12.42 mils)
+    Rule: board setup constraints edge; error
+    @(4852.57 mils, 2788.98 mils): Arc of D9 on Edge.Cuts
+    @(4854.53 mils, 2760.43 mils): Pad 4 [Net-(D10-DIN)] of D9 on F.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 19.69 mils; actual 13.78 mils)
+    Rule: board setup constraints edge; error
+    @(5709.65 mils, 5430.47 mils): Segment of D13 on Edge.Cuts
+    @(5750.00 mils, 5400.94 mils): Pad 1 [GND] of D13 on F.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 19.69 mils; actual 13.78 mils)
+    Rule: board setup constraints edge; error
+    @(5709.65 mils, 5430.47 mils): Segment of D13 on Edge.Cuts
+    @(5750.00 mils, 5460.00 mils): Pad 2 [Net-(D12-DOUT)] of D13 on F.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 19.69 mils; actual 13.78 mils)
+    Rule: board setup constraints edge; error
+    @(5575.79 mils, 5430.47 mils): Segment of D13 on Edge.Cuts
+    @(5535.43 mils, 5460.00 mils): Pad 3 [/5V] of D13 on F.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 19.69 mils; actual 13.78 mils)
+    Rule: board setup constraints edge; error
+    @(5575.79 mils, 5430.47 mils): Segment of D13 on Edge.Cuts
+    @(5535.43 mils, 5400.94 mils): Pad 4 [Net-(D13-DOUT)] of D13 on F.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 19.69 mils; actual 13.78 mils)
+    Rule: board setup constraints edge; error
+    @(6418.07 mils, 3750.00 mils): Segment of D19 on Edge.Cuts
+    @(6377.72 mils, 3779.53 mils): Pad 1 [GND] of D19 on F.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 19.69 mils; actual 13.78 mils)
+    Rule: board setup constraints edge; error
+    @(6418.07 mils, 3750.00 mils): Segment of D19 on Edge.Cuts
+    @(6377.72 mils, 3720.47 mils): Pad 2 [Net-(D18-DOUT)] of D19 on F.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 19.69 mils; actual 13.78 mils)
+    Rule: board setup constraints edge; error
+    @(6551.93 mils, 3750.00 mils): Segment of D19 on Edge.Cuts
+    @(6592.28 mils, 3720.47 mils): Pad 3 [/5V] of D19 on F.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 19.69 mils; actual 9.71 mils)
+    Rule: board setup constraints edge; error
+    @(6536.86 mils, 3793.98 mils): Arc of D19 on Edge.Cuts
+    @(6592.28 mils, 3779.53 mils): Pad 4 [Net-(D19-DOUT)] of D19 on F.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 19.69 mils; actual 12.42 mils)
+    Rule: board setup constraints edge; error
+    @(5418.74 mils, 4552.57 mils): Arc of D23 on Edge.Cuts
+    @(5447.28 mils, 4554.53 mils): Pad 4 [Net-(D23-DOUT)] of D23 on F.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 19.69 mils; actual 12.42 mils)
+    Rule: board setup constraints edge; error
+    @(5418.74 mils, 4497.43 mils): Arc of D23 on Edge.Cuts
+    @(5447.28 mils, 4495.47 mils): Pad 3 [/5V] of D23 on F.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 19.69 mils; actual 9.71 mils)
+    Rule: board setup constraints edge; error
+    @(5288.14 mils, 4481.02 mils): Arc of D23 on Edge.Cuts
+    @(5232.72 mils, 4495.47 mils): Pad 2 [Net-(D22-DOUT)] of D23 on F.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 19.69 mils; actual 9.71 mils)
+    Rule: board setup constraints edge; error
+    @(5288.14 mils, 4568.98 mils): Arc of D23 on Edge.Cuts
+    @(5232.72 mils, 4554.53 mils): Pad 1 [GND] of D23 on F.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 19.69 mils; actual 12.42 mils)
+    Rule: board setup constraints edge; error
+    @(5431.02 mils, 5342.10 mils): Arc of D22 on Edge.Cuts
+    @(5459.57 mils, 5344.06 mils): Pad 4 [Net-(D22-DOUT)] of D22 on F.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 19.69 mils; actual 12.42 mils)
+    Rule: board setup constraints edge; error
+    @(5431.02 mils, 5286.95 mils): Arc of D22 on Edge.Cuts
+    @(5459.57 mils, 5285.00 mils): Pad 3 [/5V] of D22 on F.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 19.69 mils; actual 9.71 mils)
+    Rule: board setup constraints edge; error
+    @(5300.43 mils, 5270.54 mils): Arc of D22 on Edge.Cuts
+    @(5245.00 mils, 5285.00 mils): Pad 2 [Net-(D21-DOUT)] of D22 on F.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 19.69 mils; actual 9.71 mils)
+    Rule: board setup constraints edge; error
+    @(5300.43 mils, 5358.51 mils): Arc of D22 on Edge.Cuts
+    @(5245.00 mils, 5344.06 mils): Pad 1 [GND] of D22 on F.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 19.69 mils; actual 12.42 mils)
+    Rule: board setup constraints edge; error
+    @(6458.54 mils, 5353.05 mils): Arc of D21 on Edge.Cuts
+    @(6430.00 mils, 5355.00 mils): Pad 1 [GND] of D21 on F.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 19.69 mils; actual 13.78 mils)
+    Rule: board setup constraints edge; error
+    @(6470.35 mils, 5325.47 mils): Segment of D21 on Edge.Cuts
+    @(6430.00 mils, 5295.94 mils): Pad 2 [Net-(D20-DOUT)] of D21 on F.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 19.69 mils; actual 13.78 mils)
+    Rule: board setup constraints edge; error
+    @(6604.21 mils, 5325.47 mils): Segment of D21 on Edge.Cuts
+    @(6644.57 mils, 5295.94 mils): Pad 3 [/5V] of D21 on F.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 19.69 mils; actual 13.78 mils)
+    Rule: board setup constraints edge; error
+    @(6604.21 mils, 5325.47 mils): Segment of D21 on Edge.Cuts
+    @(6644.57 mils, 5355.00 mils): Pad 4 [Net-(D21-DOUT)] of D21 on F.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 19.69 mils; actual 13.78 mils)
+    Rule: board setup constraints edge; error
+    @(6413.07 mils, 4535.00 mils): Segment of D20 on Edge.Cuts
+    @(6372.72 mils, 4564.53 mils): Pad 1 [GND] of D20 on F.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 19.69 mils; actual 9.71 mils)
+    Rule: board setup constraints edge; error
+    @(6428.14 mils, 4491.02 mils): Arc of D20 on Edge.Cuts
+    @(6372.72 mils, 4505.47 mils): Pad 2 [Net-(D19-DOUT)] of D20 on F.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 19.69 mils; actual 13.78 mils)
+    Rule: board setup constraints edge; error
+    @(6546.93 mils, 4535.00 mils): Segment of D20 on Edge.Cuts
+    @(6587.28 mils, 4505.47 mils): Pad 3 [/5V] of D20 on F.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 19.69 mils; actual 13.78 mils)
+    Rule: board setup constraints edge; error
+    @(6546.93 mils, 4535.00 mils): Segment of D20 on Edge.Cuts
+    @(6587.28 mils, 4564.53 mils): Pad 4 [Net-(D20-DOUT)] of D20 on F.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 19.69 mils; actual 9.71 mils)
+    Rule: board setup constraints edge; error
+    @(7011.02 mils, 3811.86 mils): Arc of D17 on Edge.Cuts
+    @(7025.47 mils, 3867.28 mils): Pad 4 [Net-(D17-DOUT)] of D17 on F.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 19.69 mils; actual 12.42 mils)
+    Rule: board setup constraints edge; error
+    @(7082.57 mils, 3838.74 mils): Arc of D17 on Edge.Cuts
+    @(7084.53 mils, 3867.28 mils): Pad 3 [/5V] of D17 on F.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 19.69 mils; actual 9.71 mils)
+    Rule: board setup constraints edge; error
+    @(7098.98 mils, 3708.14 mils): Arc of D17 on Edge.Cuts
+    @(7084.53 mils, 3652.72 mils): Pad 2 [Net-(D16-DOUT)] of D17 on F.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 19.69 mils; actual 9.71 mils)
+    Rule: board setup constraints edge; error
+    @(7011.02 mils, 3708.14 mils): Arc of D17 on Edge.Cuts
+    @(7025.47 mils, 3652.72 mils): Pad 1 [GND] of D17 on F.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 19.69 mils; actual 13.78 mils)
+    Rule: board setup constraints edge; error
+    @(7055.47 mils, 4644.65 mils): Segment of D16 on Edge.Cuts
+    @(7025.94 mils, 4685.00 mils): Pad 4 [Net-(D16-DOUT)] of D16 on F.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 19.69 mils; actual 12.42 mils)
+    Rule: board setup constraints edge; error
+    @(7083.05 mils, 4656.46 mils): Arc of D16 on Edge.Cuts
+    @(7085.00 mils, 4685.00 mils): Pad 3 [/5V] of D16 on F.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 19.69 mils; actual 12.42 mils)
+    Rule: board setup constraints edge; error
+    @(7083.05 mils, 4498.98 mils): Arc of D16 on Edge.Cuts
+    @(7085.00 mils, 4470.43 mils): Pad 2 [Net-(D15-DOUT)] of D16 on F.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 19.69 mils; actual 9.71 mils)
+    Rule: board setup constraints edge; error
+    @(7011.49 mils, 4525.86 mils): Arc of D16 on Edge.Cuts
+    @(7025.94 mils, 4470.43 mils): Pad 1 [GND] of D16 on F.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 19.69 mils; actual 12.42 mils)
+    Rule: board setup constraints edge; error
+    @(6753.98 mils, 5401.95 mils): Arc of D15 on Edge.Cuts
+    @(6725.43 mils, 5400.00 mils): Pad 4 [Net-(D15-DOUT)] of D15 on F.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 19.69 mils; actual 13.78 mils)
+    Rule: board setup constraints edge; error
+    @(6765.79 mils, 5429.53 mils): Segment of D15 on Edge.Cuts
+    @(6725.43 mils, 5459.06 mils): Pad 3 [/5V] of D15 on F.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 19.69 mils; actual 9.71 mils)
+    Rule: board setup constraints edge; error
+    @(6884.57 mils, 5473.51 mils): Arc of D15 on Edge.Cuts
+    @(6940.00 mils, 5459.06 mils): Pad 2 [Net-(D14-DOUT)] of D15 on F.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 19.69 mils; actual 12.42 mils)
+    Rule: board setup constraints edge; error
+    @(6911.46 mils, 5401.95 mils): Arc of D15 on Edge.Cuts
+    @(6940.00 mils, 5400.00 mils): Pad 1 [GND] of D15 on F.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 19.69 mils; actual 12.42 mils)
+    Rule: board setup constraints edge; error
+    @(6166.26 mils, 5402.43 mils): Arc of D14 on Edge.Cuts
+    @(6137.72 mils, 5400.47 mils): Pad 4 [Net-(D14-DOUT)] of D14 on F.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 19.69 mils; actual 12.42 mils)
+    Rule: board setup constraints edge; error
+    @(6166.26 mils, 5457.57 mils): Arc of D14 on Edge.Cuts
+    @(6137.72 mils, 5459.53 mils): Pad 3 [/5V] of D14 on F.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 19.69 mils; actual 9.71 mils)
+    Rule: board setup constraints edge; error
+    @(6296.86 mils, 5473.98 mils): Arc of D14 on Edge.Cuts
+    @(6352.28 mils, 5459.53 mils): Pad 2 [Net-(D13-DOUT)] of D14 on F.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 19.69 mils; actual 12.42 mils)
+    Rule: board setup constraints edge; error
+    @(6323.74 mils, 5402.43 mils): Arc of D14 on Edge.Cuts
+    @(6352.28 mils, 5400.47 mils): Pad 1 [GND] of D14 on F.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 19.69 mils; actual 12.42 mils)
+    Rule: board setup constraints edge; error
+    @(4971.26 mils, 5392.43 mils): Arc of D12 on Edge.Cuts
+    @(4942.72 mils, 5390.47 mils): Pad 4 [Net-(D12-DOUT)] of D12 on F.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 19.69 mils; actual 12.42 mils)
+    Rule: board setup constraints edge; error
+    @(4971.26 mils, 5447.57 mils): Arc of D12 on Edge.Cuts
+    @(4942.72 mils, 5449.53 mils): Pad 3 [/5V] of D12 on F.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 19.69 mils; actual 9.71 mils)
+    Rule: board setup constraints edge; error
+    @(5101.86 mils, 5463.98 mils): Arc of D12 on Edge.Cuts
+    @(5157.28 mils, 5449.53 mils): Pad 2 [Net-(D11-DOUT)] of D12 on F.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 19.69 mils; actual 12.42 mils)
+    Rule: board setup constraints edge; error
+    @(5128.74 mils, 5392.43 mils): Arc of D12 on Edge.Cuts
+    @(5157.28 mils, 5390.47 mils): Pad 1 [GND] of D12 on F.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 19.69 mils; actual 12.42 mils)
+    Rule: board setup constraints edge; error
+    @(4848.05 mils, 4478.54 mils): Arc of D11 on Edge.Cuts
+    @(4850.00 mils, 4450.00 mils): Pad 4 [Net-(D11-DOUT)] of D11 on F.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 19.69 mils; actual 12.42 mils)
+    Rule: board setup constraints edge; error
+    @(4792.90 mils, 4478.54 mils): Arc of D11 on Edge.Cuts
+    @(4790.94 mils, 4450.00 mils): Pad 3 [/5V] of D11 on F.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 19.69 mils; actual 9.71 mils)
+    Rule: board setup constraints edge; error
+    @(4776.49 mils, 4609.14 mils): Arc of D11 on Edge.Cuts
+    @(4790.94 mils, 4664.57 mils): Pad 2 [Net-(D10-DOUT)] of D11 on F.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 19.69 mils; actual 9.71 mils)
+    Rule: board setup constraints edge; error
+    @(4864.46 mils, 4609.14 mils): Arc of D11 on Edge.Cuts
+    @(4850.00 mils, 4664.57 mils): Pad 1 [GND] of D11 on F.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 19.69 mils; actual 12.42 mils)
+    Rule: board setup constraints edge; error
+    @(4858.05 mils, 3688.98 mils): Arc of D10 on Edge.Cuts
+    @(4860.00 mils, 3660.43 mils): Pad 4 [Net-(D10-DOUT)] of D10 on F.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 19.69 mils; actual 12.42 mils)
+    Rule: board setup constraints edge; error
+    @(4802.90 mils, 3688.98 mils): Arc of D10 on Edge.Cuts
+    @(4800.94 mils, 3660.43 mils): Pad 3 [/5V] of D10 on F.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 19.69 mils; actual 9.71 mils)
+    Rule: board setup constraints edge; error
+    @(4786.49 mils, 3819.57 mils): Arc of D10 on Edge.Cuts
+    @(4800.94 mils, 3875.00 mils): Pad 2 [Net-(D10-DIN)] of D10 on F.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 19.69 mils; actual 12.42 mils)
+    Rule: board setup constraints edge; error
+    @(4858.05 mils, 3846.46 mils): Arc of D10 on Edge.Cuts
+    @(4860.00 mils, 3875.00 mils): Pad 1 [GND] of D10 on F.Cu
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(6587.72 mils, 4230.00 mils): Track [/COL1] on F.Cu, length 5.56 mils
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(6332.05 mils, 2400.00 mils): Track [/OLED_SDA] on F.Cu, length 3.75 mils
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(6762.72 mils, 4455.47 mils): Segment of SW4 on F.Silkscreen
+    @(6480.00 mils, 4432.64 mils): Reference field of D20
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(6762.72 mils, 3665.47 mils): Segment of SW2 on F.Silkscreen
+    @(6485.00 mils, 3647.64 mils): Reference field of D19
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(5024.25 mils, 1796.38 mils): Rectangle of D7 on F.Silkscreen
+    @(4967.09 mils, 1898.58 mils): Reference field of SW7
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(5499.02 mils, 5356.65 mils): Segment of D13 on F.Silkscreen
+    @(5495.98 mils, 5240.71 mils): Segment of D22 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(5499.02 mils, 5504.29 mils): Segment of D13 on F.Silkscreen
+    @(5495.98 mils, 5388.35 mils): Segment of D22 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(5499.02 mils, 5504.29 mils): Segment of D13 on F.Silkscreen
+    @(5495.98 mils, 5240.71 mils): Segment of D22 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(4897.72 mils, 5059.53 mils): Segment of D5 on F.Silkscreen
+    @(4897.72 mils, 5090.47 mils): Reference field of D5
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(5622.72 mils, 3665.47 mils): Segment of SW1 on F.Silkscreen
+    @(5327.28 mils, 3642.64 mils): Reference field of D24
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(5622.72 mils, 4445.47 mils): Segment of SW3 on F.Silkscreen
+    @(5340.00 mils, 4422.64 mils): Reference field of D23
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(6762.72 mils, 5245.47 mils): Segment of SW6 on F.Silkscreen
+    @(6537.28 mils, 5223.11 mils): Reference field of D21
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(6522.52 mils, 1897.01 mils): Reference field of SW8
+    @(6547.72 mils, 1850.47 mils): PTH pad 1 [/ROW3] of D8
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(4897.72 mils, 5090.47 mils): Reference field of D5
+    @(4897.72 mils, 5100.47 mils): PTH pad 1 [/ROW2] of D5
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(4897.72 mils, 4300.47 mils): Reference field of D3
+    @(4897.72 mils, 4300.47 mils): PTH pad 1 [/ROW1] of D3
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(6037.72 mils, 5120.47 mils): Reference field of D6
+    @(6037.72 mils, 5120.47 mils): PTH pad 1 [/ROW2] of D6
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(5638.15 mils, 2449.65 mils): Arc of U1 on B.Silkscreen
+    @(5609.61 mils, 2415.00 mils): PTH pad 8 [/ROW3] of U1
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(6179.69 mils, 2447.88 mils): Arc of U1 on B.Silkscreen
+    @(6210.00 mils, 2415.00 mils): PTH pad 7 [/ROW2] of U1
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(6260.20 mils, 1780.35 mils): Segment of U1 on B.Silkscreen
+    @(6210.00 mils, 2415.00 mils): PTH pad 7 [/ROW2] of U1
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(6260.20 mils, 1780.35 mils): Segment of U1 on B.Silkscreen
+    @(6210.00 mils, 2315.00 mils): PTH pad 6 [/OLED_SCL] of U1
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(6260.20 mils, 1780.35 mils): Segment of U1 on B.Silkscreen
+    @(6210.00 mils, 2215.00 mils): PTH pad 5 [/OLED_SDA] of U1
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(6260.20 mils, 1780.35 mils): Segment of U1 on B.Silkscreen
+    @(6210.00 mils, 2015.00 mils): PTH pad 3 [/ENC1_A] of U1
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(6260.20 mils, 1780.35 mils): Segment of U1 on B.Silkscreen
+    @(6210.00 mils, 1915.00 mils): PTH pad 2 [/COL1] of U1
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(6260.20 mils, 1780.35 mils): Segment of U1 on B.Silkscreen
+    @(6210.00 mils, 1815.00 mils): PTH pad 1 [/COL0] of U1
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(6260.20 mils, 1780.35 mils): Segment of U1 on B.Silkscreen
+    @(6210.00 mils, 2115.00 mils): PTH pad 4 [/ROW1] of U1
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(5559.41 mils, 2449.65 mils): Segment of U1 on B.Silkscreen
+    @(5609.61 mils, 1815.00 mils): PTH pad 14 [/5V] of U1
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(5559.41 mils, 2449.65 mils): Segment of U1 on B.Silkscreen
+    @(5609.61 mils, 1915.00 mils): PTH pad 13 [GND] of U1
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(5559.41 mils, 2449.65 mils): Segment of U1 on B.Silkscreen
+    @(5609.61 mils, 2015.00 mils): PTH pad 12 [/3V3] of U1
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(5559.41 mils, 2449.65 mils): Segment of U1 on B.Silkscreen
+    @(5609.61 mils, 2115.00 mils): PTH pad 11 [/RGB_DIN] of U1
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(5559.41 mils, 2449.65 mils): Segment of U1 on B.Silkscreen
+    @(5609.61 mils, 2215.00 mils): PTH pad 10 [/ENC1_B] of U1
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(5559.41 mils, 2449.65 mils): Segment of U1 on B.Silkscreen
+    @(5609.61 mils, 2315.00 mils): PTH pad 9 [/ROW0] of U1
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(5559.41 mils, 2449.65 mils): Segment of U1 on B.Silkscreen
+    @(5609.61 mils, 2415.00 mils): PTH pad 8 [/ROW3] of U1
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(5639.91 mils, 1782.11 mils): Arc of U1 on B.Silkscreen
+    @(5609.61 mils, 1815.00 mils): PTH pad 14 [/5V] of U1
+
+** Found 0 unconnected pads **
+
+** Found 0 Footprint errors **
+
+** Ignored checks **
+    - Footprint has no courtyard defined
+    - Track endpoint not centered on via
+    - Tuning profile track geometries
+    - Footprint doesn't match symbol's footprint filters
+    - Footprint component type doesn't match footprint pads
+
+** End of Report **
