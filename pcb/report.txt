@@ -1,0 +1,11 @@
+Plotted to 'C:\Users\Jainy\Downloads\macopad\gerber\macopad-F_Cu.gbr'.
+Plotted to 'C:\Users\Jainy\Downloads\macopad\gerber\macopad-B_Cu.gbr'.
+Plotted to 'C:\Users\Jainy\Downloads\macopad\gerber\macopad-F_Paste.gbr'.
+Plotted to 'C:\Users\Jainy\Downloads\macopad\gerber\macopad-B_Paste.gbr'.
+Plotted to 'C:\Users\Jainy\Downloads\macopad\gerber\macopad-F_Silkscreen.gbr'.
+Plotted to 'C:\Users\Jainy\Downloads\macopad\gerber\macopad-B_Silkscreen.gbr'.
+Plotted to 'C:\Users\Jainy\Downloads\macopad\gerber\macopad-F_Mask.gbr'.
+Plotted to 'C:\Users\Jainy\Downloads\macopad\gerber\macopad-B_Mask.gbr'.
+Plotted to 'C:\Users\Jainy\Downloads\macopad\gerber\macopad-Edge_Cuts.gbr'.
+Created Gerber job file 'C:\Users\Jainy\Downloads\macopad\gerber\macopad-job.gbrjob'.
+Info: Done.
