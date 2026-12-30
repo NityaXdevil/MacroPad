@@ -3,6 +3,12 @@ This is a mini macropad with 6 mechanical keys , 1 oled screen and 2 rotatory en
 
 # Cad
 
+Front:
+<img width="328" height="241" alt="image" src="https://github.com/user-attachments/assets/01fc9729-4caf-4b2c-932f-a42cd1f976ed" />
+
+Side View:
+<img width="416" height="481" alt="image" src="https://github.com/user-attachments/assets/87659a1e-50f5-47f4-9572-8484cc09cc8f" />
+
 
 
 # PCB
