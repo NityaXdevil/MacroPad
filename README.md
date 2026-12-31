@@ -28,15 +28,15 @@ PCB Design:
 
 Here should be everything you need to make this hackpad
 
--6x Cherry MX Switches
--6x DSA Keycaps
--4x M3x5x4 Heatset inserts
--4x M3x16mm SHCS Bolts
--8x 1N4148 DO-35 Diodes.
--16x SK6812 MINI-E LEDs
--1x 0.91" 128x32 OLED Display
--2x EC11 Rotary Encoder
--1x XIAO RP2040
+-6x Cherry MX Switches\
+-6x DSA Keycaps\
+-4x M3x5x4 Heatset inserts\
+-4x M3x16mm SHCS Bolts\
+-8x 1N4148 DO-35 Diodes\
+-16x SK6812 MINI-E LEDs\
+-1x 0.91" 128x32 OLED Display\
+-2x EC11 Rotary Encoder\
+-1x XIAO RP2040\
 -1x case — 2 printed parts (top + bottom) + 2x printed encoder knobs
 
 
