@@ -28,7 +28,7 @@ PCB Design:
 
 Here should be everything you need to make this hackpad
 
--6x Cherry MX Switches
+-6x Cherry MX Switches\n
 -6x DSA Keycaps
 -4x M3x5x4 Heatset inserts
 -4x M3x16mm SHCS Bolts
