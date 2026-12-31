@@ -13,13 +13,16 @@ Side View:
 
 # PCB
 Schematic:
-<img width="543" height="379" alt="image" src="https://github.com/user-attachments/assets/e57a01ad-cea3-471b-a39d-6d1bcd84b8cb" />
+<img width="1023" height="725" alt="image" src="https://github.com/user-attachments/assets/3197ee95-13e5-4b79-9fc1-e44fb9684985" />
+
 
 PCB Design:
-<img width="446" height="691" alt="image" src="https://github.com/user-attachments/assets/b5dafa13-fb04-44b9-bc84-998437aea9c3" />
+<img width="402" height="478" alt="image" src="https://github.com/user-attachments/assets/80b207d3-c0fc-454f-bcbf-73cb061cefbb" />
+
 
 3D:
-<img width="551" height="832" alt="image" src="https://github.com/user-attachments/assets/6bf76f05-30c0-41de-896f-ee3728b983ed" />
+<img width="951" height="723" alt="image" src="https://github.com/user-attachments/assets/3cc10341-5c72-49c9-8c0f-2adf080b0401" />
+
 
 # BOM
 
